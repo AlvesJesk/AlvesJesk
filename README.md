@@ -1,10 +1,18 @@
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=282a36&height=120&section=header"/>
+<div style="display: inline_block" align="center">
+  
+### Oii! Tudo bem ? 👋
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=ff79c6&size=35&center=true&vCenter=true&width=1000&lines=Olá,+Seja+Bem+Vindo(a)!+:%29;Meu+nome+é+Jessica+Alves;Sou+Bacharelanda+em+Sistemas+de+Informação;atualmente+no+8º+Período.)](https://git.io/typing-svg)
+Sou **Engenheira de Dados Jr**. Construo e mantenho pipelines ETL em AWS, <br> da ingestão do dado à entrega confiável para o negócio.
 
-<br>
+### Stack
 
-<hr />
+| Área | Ferramentas |
+| --- | --- |
+| Linguagens | Python, SQL |
+| Processamento | PySpark, pandas, Databricks |
+| Cloud | AWS (S3, Glue, Athena) |
+| Visualização | Power BI |
 
 <div style="display: inline_block" align="center"><br>
   <img align="center" alt="Rafa-Js" height="60" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg">
@@ -12,19 +20,38 @@
   <img align="center" alt="Rafa-HTML" height="60" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original-wordmark.svg">
 <br>
 
-<div align="center"> 
-  <a href="https://www.instagram.com/alves_jesk" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  <a href ="mailto:alvesjesk24@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/alves-jess" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>   
-</div>
- 
+### Trajetória
 
-<div align="center">
+| Período | Onde | Função |
+| --- | --- | --- |
+| mai/2026 – atual | Itaú Unibanco | Engenheira de Dados Jr |
+| out/2025 – mai/2026 | Itaú Unibanco | Estagiária de Engenharia de Dados |
+| out/2024 – out/2025 | Grão Direto | Analista de Dados |
+| mar/2024 – out/2024 | CAIXA | Jovem Aprendiz |
+
+**Formação:** Sistemas de Informação, UNIUBE (conclusão em 2027)  
+**Certificação:** Professional - Data Engineering, Itaú (ago/2026)
+
+<!--
+### Projetos
+Descomente este bloco quando o primeiro projeto estiver publicado.
+
+| Projeto | O que resolve | Tecnologias |
+| --- | --- | --- |
+| [Nome](https://github.com/SEU_USUARIO/repositorio) | Uma frase sobre o problema e o resultado | Python, SQL |
+-->
+
+### Contribuições
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlvesJeskDev/AlvesJeskDev/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AlvesJeskDev/AlvesJeskDev/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/AlvesJeskDev/AlvesJeskDev/output/github-contribution-grid-snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlvesJesk/AlvesJesk/output/github-contribution-grid-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/AlvesJesk/AlvesJesk/output/github-contribution-grid-snake.svg" width="100%" alt="Animação da cobrinha sobre o gráfico de contribuições">
 </picture>
-</div>
+
+### Contato
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-3E2C23?style=flat-square)](https://www.linkedin.com/in/alves-jess)
+[![E-mail](https://img.shields.io/badge/E--mail-6F4E37?style=flat-square&logo=gmail&logoColor=F5EFE6)](mailto:alvesjesk24@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-A67B5B?style=flat-square&logo=instagram&logoColor=F5EFE6)](https://www.instagram.com/jess.data)
 
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=282a36&height=120&section=footer"/>
